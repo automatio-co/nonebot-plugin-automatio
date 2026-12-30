@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nonebot-plugin-automatio"
+version = "0.1.0"
+description = "Web search and page reading for NoneBot, using Automatio"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Automatio", email = "support@automatio.ai" }]
+keywords = ["nonebot", "nonebot2", "web search", "automatio"]
+dependencies = ["nonebot2>=2.4.0", "pydantic", "httpx"]
+
+[project.urls]
+Homepage = "https://automatio.ai"
+Repository = "https://github.com/automatio-co/nonebot-plugin-automatio"
+Issues = "https://github.com/automatio-co/nonebot-plugin-automatio/issues"
